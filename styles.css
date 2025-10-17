@@ -1,0 +1,187 @@
+/* Reset CSS para garantir consistência entre navegadores cologando valores predefinidos */
+* {    
+    margin: 0;/* Margem padrão para todos os elementos */
+    padding: 0;/* Espaçamento interno padrão para todos os elementos */
+    box-sizing: border-box; /* Inclui bordas e padding na largura e altura totais dos elementos */
+    list-style: none; /* Remove marcadores de listas */
+    font-family: "Montserrat", sans-serif; /* Fonte padrão para o site */ 
+}
+
+header { /* Estilos para o cabeçalho */
+    background-color: #03A596; /* Cor de fundo do cabeçalho */
+    color: #ffffff; /* Cor do texto do cabeçalho */
+}
+
+header div {
+    padding: 24px 48px; /* Espaçamento interno do cabeçalho */
+    text-align: center; /* Centraliza o texto */
+    display: flex;/* Usa flexbox para layout flexível */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-between; /* Espaça os itens igualmente */
+    width: 80%; /* Define a largura do cabeçalho */
+    margin: 0 auto; /* Centraliza o cabeçalho horizontalmente */
+}
+
+header div nav ul { /* Estilos para a lista de navegação no cabeçalho */
+    display: flex; /* Usa flexbox para layout flexível */
+    justify-content: center; /* Centraliza e distribui os itens da lista */
+    gap: 24px; /* Espaçamento entre os itens da lista */  
+}
+
+header div nav ul li a {
+    color: #ffffff; /* Cor do texto dos links de navegação */
+    font-weight: 600; /* Define a espessura da fonte */
+    font-size: 20px; /* Define o tamanho da fonte */
+    transition: color 0.4s ease-in-out; /* Animação suave para a mudança de cor */
+}
+
+header nav ul li{
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    position: relative; /* Define a posição como relativa para permitir posicionamento absoluto dos pseudo-elementos */
+    padding: 2px 0; /* Adiciona espaçamento interno aos itens da lista */;
+}
+
+header nav ul li::after{
+    content: ''; /* Conteúdo do pseudo-elemento */
+    position: absolute; /* Posicionamento absoluto em relação ao item pai */
+    left: 0; /* Posição à esquerda */
+    bottom: 0; /* Posição na parte inferior */
+    width: 0; /* Largura total do item */
+    height: 3px; /* Altura da linha */
+    background-color: #fff; /* Cor da linha */
+    transition: width 0.4s ease-in-out ; /* Animação suave para a expansão da linha */
+}
+
+header nav ul li:hover::after{
+    width: 100%; /* Expande a largura para 100% ao passar o mouse */
+    transition: width 0.4s ease-in-out ; /* Animação suave para a expansão da linha */
+}
+
+header nav ul li a:hover{
+    color: #010188; /* Cor do texto dos links de navegação ao passar o mouse */
+    transition: color 0.4s ease-in-out; /* Animação suave para a mudança de cor */
+}
+
+body{
+    background-color: #01726786;
+}
+
+hr {
+    margin: 18px 0; /* Espaçamento acima e abaixo da linha */
+    border:  2px solid #010188; /* Estilo da linha */
+    border-radius: 2px; /* Bordas arredondadas */
+}
+
+
+.logo{
+    text-shadow: 0px 0px 15px #010188;
+}
+
+
+a { /* Estilos para links */
+    text-decoration: none; /* Remove sublinhado dos links */
+    color: #ffffff; /* Herda a cor do elemento pai */
+    font-weight: 600; /* Define a espessura da fonte */
+    font-size: 18px; /* Define o tamanho da fonte */
+}
+
+section {
+    margin: 32px 0; /* Espaçamento acima e abaixo da seção */
+    width: 80%; /* Define a largura da seção */
+    margin: 0 auto; /* Centraliza a seção horizontalmente */
+}
+
+.sobreLoja {
+display: grid; /* Usa grid para layout */
+grid-template-columns: repeat(2, 45%); /* Define 2 colunas com largura de 45% cada */
+column-gap: 10%; /* Espaçamento entre as colunas */
+row-gap: 5%; /* Espaçamento entre as linhas */
+gap: 20px; /* Espaçamento entre os itens */
+padding: 32px; /* Espaçamento interno */
+width: 80%; /* Define a largura da seção */
+margin: 0 auto; /* Centraliza a seção horizontalmente */
+justify-content: space-between; /* Espaça os itens igualmente */
+color: #ffffff; /* Cor do texto dentro da seção */
+}
+
+section h2 {
+    font-size: 32px; /* Define o tamanho da fonte do título */
+    margin-bottom: 16px; /* Espaçamento abaixo do título */
+}
+
+section p {
+    font-size: 24px; /* Define o tamanho da fonte do parágrafo */
+    font-weight: 500; /* Define a espessura da fonte */
+    line-height: 1.6; /* Espaçamento entre linhas para melhor legibilidade */
+}
+
+.sobreLoja img {
+    width: 100%; /* Define a largura da imagem */
+    border-radius: 4px; /* Bordas arredondadas */
+}
+
+
+.produtos {
+    width: 80%; /* Define a largura da seção de produtos */
+    margin: 0 auto; /* Centraliza a seção horizontalmente */
+    padding: 32px 0; /* Espaçamento interno */
+    color: #ffffff; /* Cor do texto dentro da seção de produtos */
+}
+
+.produtos div{
+    display: grid; /* Usa grid para layout */
+    grid-template-columns: repeat(4, 24%); /* Define 4 colunas com largura de 24% cada */
+    column-gap: 1%; /* Espaçamento entre as colunas */
+    row-gap: 5%; /* Espaçamento entre as linhas */
+}
+
+article {
+    color: #ffffff; /* Cor do texto dentro do article */
+    margin: 16px; /* Espaçamento ao redor do article */
+    display: flex; /* antes estava como block */
+    flex-direction: column; /* empilha os elementos dentro do article */
+    gap: 16px; /* espaço entre os objetos (ajuste conforme necessário) */
+    text-align: center; /* centraliza o texto */
+    align-items: center; /* centraliza horizontalmente os elementos filhos */
+}
+
+article img:hover {
+    transform: scale(1.4); /* Aumenta ligeiramente o tamanho ao passar o mouse */
+    transition: transform 0.6s ease; /* Animação suave para a transformação */
+}
+
+
+article img {
+    width: 100%; /* Define a largura da imagem para ocupar todo o espaço do contêiner */
+    margin: 16px; /* Espaçamento ao redor da imagem */;
+    border-radius: 4px; /* Bordas arredondadas */
+}
+
+article h2, h6 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;       /* número máximo de linhas */
+    -webkit-box-orient: vertical; /* define a orientação da caixa flexível */
+    overflow: hidden; /* Esconde o texto que ultrapassa o limite */
+    text-overflow: ellipsis;  /* Adiciona reticências (...) se o texto for cortado */
+    line-height: 1.25;           /* ajuste se necessário */
+    max-height: calc(1.25em * 2); /* altura máxima = linha * número de linhas */
+}
+
+button {
+    background-color: #03A596; /* Cor de fundo do botão */
+    color: #ffffff; /* Cor do texto do botão */
+    border: none; /* Remove a borda padrão */
+    padding: 12px 24px; /* Espaçamento interno do botão */
+    border-radius: 4px; /* Bordas arredondadas */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+    font-weight: 600; /* Define a espessura da fonte */
+    transition: background-color 0.3s ease; /* Animação suave para a mudança de cor */
+}
+
+button:hover {
+    background-color: #010188; /* Cor de fundo do botão ao passar o mouse */
+    transform: scale(1.4); /* Aumenta ligeiramente o tamanho ao passar o mouse */
+    transition: transform 0.6s ease; /* Animação suave para a transformação */
+}
+
+

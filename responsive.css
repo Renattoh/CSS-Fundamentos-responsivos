@@ -1,0 +1,49 @@
+@media screen and (min-width: 641px) and (max-width:1023px) {
+
+
+
+    .sobreLoja {
+        display: block;
+    }
+
+    .produtos {
+        display: block; /* */        
+    }
+
+    .produtos div {
+            display: grid;
+            grid-template-columns: 1fr 1fr; /* duas colunas iguais */
+            gap: 20px; /* espaço entre as colunas (opcional) */
+        }
+}
+
+@media screen and (max-width:640px) {
+    
+    header div {
+        padding: 4px 2px; /*Margin para */
+        margin: 0 20px;   
+    }
+
+    header div nav ul{
+        display: grid; 
+        gap: 5px;  
+        justify-content: flex-start;
+    }
+
+    .sobreLoja {
+        display: block;
+    }
+
+    .produtos {
+        display: block;    
+    }
+
+    .produtos div {
+        display: grid;
+        grid-template-columns: 1fr; /* oque eu colocoaqu */
+            gap: 20px; /* espaço entre as colunas (opcional) */
+    }
+
+    .produtos{}
+
+}
